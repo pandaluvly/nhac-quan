@@ -1,0 +1,15 @@
+.gradle/
+build/
+local.properties
+*.apk
+*.jks
+*.keystore
+nhac/
+.env
+.env.*
+.worktrees/
+.gitnexus/
+.claude/
+AGENTS.md
+CLAUDE.md
+.ai/
